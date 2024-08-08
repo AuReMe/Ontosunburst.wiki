@@ -5,8 +5,8 @@
 
 # Usage
 
-* [Library](https://github.com/AuReMe/Ontosunburst/wiki/00-Library.md)
-* [Command Line](https://github.com/AuReMe/Ontosunburst/wiki/01-CommandLine.md)
+* [Library](https://github.com/AuReMe/Ontosunburst/wiki/00-Library)
+* [Command Line](https://github.com/AuReMe/Ontosunburst/wiki/01-CommandLine)
 
 # Methods
 
