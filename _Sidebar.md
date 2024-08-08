@@ -1,7 +1,7 @@
 # Start
 
 * [Home](https://github.com/AuReMe/Ontosunburst/wiki)
-* [Installation](https://github.com/AuReMe/Ontosunburst/wiki/Files-Installation)
+* [Installation](https://github.com/AuReMe/Ontosunburst/wiki/Installation)
 
 # Methods
 
