@@ -14,5 +14,21 @@ interpreting these sets without loss of information.
 The method can be applied to a wide range of concepts and associated 
 ontologies, and even allows you to use your own locally-defined ontology.
 
+# Start
 
+
+* [Installation](https://github.com/AuReMe/Ontosunburst/wiki/Installation)
+
+# Methods
+
+* [Analysis](https://github.com/AuReMe/Ontosunburst/wiki/Analysis)
+* [Ontologies]()
+* [Weighting]()
+* [Comparison]()
+* [Additional options]()
+
+# Usage
+
+* [Library]()
+* [Command Line]()
 
