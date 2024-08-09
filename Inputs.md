@@ -6,8 +6,9 @@ The inputs are sets :
 - Reference set
 
 With associated :
-- Abundances
-- Scores
+- Abundances : Corresponding to the input 
+[weights](https://github.com/AuReMe/Ontosunburst/wiki/Weighting)
+- Scores : For [enrichment analysis](https://github.com/AuReMe/Ontosunburst/wiki/Analysis)
 
 # Input Exemple :
 
@@ -107,7 +108,7 @@ ontosunburst(interest_set=['A', 'B', 'C'])
 
 ### TSV interest set file `interest_set.tsv`
 
-The TSV interest set input file must have 1 to 3 columns respectively : 
+The TSV interest set input file must have no header and 1 to 3 columns respectively : 
 1. concept ID
 2. abundance
 3. score 
@@ -153,7 +154,7 @@ Set interest set abundances to `1` and ancestors abundances to `0`
 
 ### TSV reference set file `reference_set.tsv`
 
-The TSV interest set input file must have 1 to 2 columns respectively : 
+The TSV interest set input file must have no header and 1 to 2 columns respectively : 
 1. concept ID
 2. abundance
 
