@@ -117,3 +117,14 @@ equal to sector's proportion.
 - Then **C** has as size *0.8*
 - Then **A** has as size *0.6* : ${0.75 \over {0.75+0.25}} \times 0.8$
 - Then **B** has as size *0.2* : ${0.25 \over {0.75+0.25}} \times 0.8$
+
+## Consequences
+
+The re-calculation can cause visual delusions on the figure.
+Per exemple if the root R (proportion 1) has 3 children : A, B and C with each a 
+proportion of 0.5, the figure will show three sectors under the root with a 
+ratio at 33.3% (instead of 50%).
+
+In this case the colorization in topology analysis can help to compare sectors proportions.
+
+This situation happens in cases where the ontology has concepts with more than 1 parent. 
