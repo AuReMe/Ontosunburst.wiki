@@ -113,7 +113,7 @@ equal to sector's proportion.
 - **C** has as proportion *0.8*
 
 **Finality**
-- *0.5+0.5 > 0.8*
+- *0.75+0.25 > 0.8*
 - Then **C** has as size *0.8*
 - Then **A** has as size *0.6* : ${0.75 \over {0.75+0.25}} \times 0.8$
 - Then **B** has as size *0.2* : ${0.25 \over {0.75+0.25}} \times 0.8$
