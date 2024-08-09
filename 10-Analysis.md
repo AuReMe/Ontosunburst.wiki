@@ -38,4 +38,58 @@ ontosunburst -a ANALYSIS
 
 Enrichment analysis can be performed in 2 ways :
 
-- With precalculated p-values 
+1. Calculating p-values (interest set + reference set required)
+2. With precalculated p-values (reference set optional)
+
+## 1. Calculating p-values 
+
+The enrichment analysis will calculate enrichment score for all concepts and 
+their ancestors of the interest set based on the given reference set.
+
+### Requirements
+
+- An interest set :
+  - Library : `interest_set` parameter (+ `abundances` if available)
+  - Command line : `--input`, `-i` argument (ID + abundances *(optional)*)
+- A reference set :
+  - Library : `reference_set` parameter (+ `ref_abundances` if available)
+  - Command line : `--ref`, `-ir` argument (ID + abundances *(optional)*)
+- Enrichment analysis :
+  - Library : `analysis='enrichment'`
+  - Command line : `--analysis enrichment`, `-a enrichment`
+  
+### Options
+
+- Enrichment test : binomial test (DEFAULT) or hypergeometric test
+  - Library : `test='binomial'` or `test='hypergeometric'`
+  - Command line : `--test binomial`, `-t binomial` or `--test hypergeometric`, `-t hypergeometric`
+
+
+## 2. Precalculated p-values
+
+The p-values has been precalculated by the user and given as input. We recommend to
+calculate p-values for all concepts of the interest set and a maximum of their ancestor 
+to obtain a relevant figure. If no p-value given to a concept or one of their ancestor, 
+value will be set to `nan`.
+
+If only interest set p-values has been calculated, turn `show_leaves` parameter to True 
+to display the leaves interest concepts.
+
+### Requirements
+
+- An interest set :
+  - Library : `interest_set` parameter (+ `abundances` if available)
+  - Command line : `--input`, `-i` argument (ID + abundances + scores)
+- The p-values (score) of the interest set concept + ancestors :
+  - Library : `scores` parameter (`dict(ID: score)`)
+  - Command line : score column (col 3) of `--input`, `-i` argument 
+(ID + abundances + **scores**). If no abundance set to 1 (col 2) for each input concept.
+- Enrichment analysis :
+  - Library : `analysis='enrichment'`
+  - Command line : `--analysis enrichment`, `-a enrichment`
+
+### Options
+
+- A reference set :
+  - Library : `reference_set` parameter (+ `ref_abundances` if available)
+  - Command line : `--ref`, `-ir` argument (ID + abundances *(optional)*)
