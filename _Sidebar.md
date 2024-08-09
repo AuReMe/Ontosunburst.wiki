@@ -12,7 +12,7 @@
 
 * [Analysis](https://github.com/AuReMe/Ontosunburst/wiki/Analysis)
 * [Ontologies]()
-* [Weighting]()
+* [Weighting](https://github.com/AuReMe/Ontosunburst/wiki/Weighting)
 * [Comparison]()
 * [Additional options]()
 
