@@ -67,6 +67,7 @@ equal to sector's proportion.
 - **C** has as proportion *0.6*
 
 
+
 - *0.2+0.3 < 0.6*
 - Then **C** has as proportion *0.6*
 - Then **A** has as proportion *0.3*
@@ -81,6 +82,7 @@ equal to sector's proportion.
 - **C** has as proportion *0.5*
 
 
+
 - *0.2+0.3 = 0.5*
 - Then **C** has as proportion *0.5*
 - Then **A** has as proportion *0.3*
@@ -93,6 +95,7 @@ equal to sector's proportion.
 - **B** has as parents **C**
 - **B** has as proportion *0.25*
 - **C** has as proportion *0.8*
+
 
 
 - *0.5+0.5 > 0.8*
