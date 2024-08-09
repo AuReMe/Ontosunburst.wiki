@@ -105,7 +105,8 @@ to display the leaves interest concepts.
 - The p-values (score) of the interest set concept + ancestors :
   - Library : `scores` parameter (`dict(ID: score)`)
   - Command line : score column (**col3**) of `--input`, `-i` argument 
-(col1 : ID + col2 : abundances + **col3 : scores**). If no abundance (**col2**), set to 1 for each input concept.
+(col1 : ID + col2 : abundances + **col3 : scores**). If no abundance (**col2**), 
+set to 1 for each interest set input concept and to 0 for each ancestor.
 - Enrichment analysis :
   - Library : `analysis='enrichment'`
   - Command line : `--analysis enrichment`, `-a enrichment`
