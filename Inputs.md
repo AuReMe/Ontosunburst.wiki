@@ -40,37 +40,66 @@ With associated :
 
 # Library inputs
 
-### Code Examples
+## Code Examples
+
+### With reference
 
 #### All information
 ```python
-ontosunburst(interest_set=['A', 'B', 'C'], abundances=[8, 3, 1],
+ontosunburst(interest_set=['A', 'B', 'C'], 
+             abundances=[8, 3, 1],
              scores={'A': 0.002, 'B': 0.5, 'C': 0.2, 'AB': 0.01, 'BC': 0.007, 'ABBC': 1.0},
              reference_set=['A', 'B', 'C', 'D', 'E', 'F'], 
              ref_abundances=[8, 12, 3, 10, 1, 22])
 ```
 
-#### No abundances (default to 1 for each concept)
+#### No abundances (default to 1 for each concept) + Score
 ```python
 ontosunburst(interest_set=['A', 'B', 'C'],
              scores={'A': 0.002, 'B': 0.5, 'C': 0.2, 'AB': 0.01, 'BC': 0.007, 'ABBC': 1.0},
              reference_set=['A', 'B', 'C', 'D', 'E', 'F'])
 ```
 
-#### No score (for topology analysis or to calculate score in enrichment analysis)
+#### No abundances (default to 1 for each concept) + No score (calculated)
 ```python
-ontosunburst(interest_set=['A', 'B', 'C'], abundances=[8, 3, 1],
+ontosunburst(interest_set=['A', 'B', 'C'],
+             reference_set=['A', 'B', 'C', 'D', 'E', 'F'])
+```
+
+
+#### No score (for topology analysis or to calculate score in enrichment analysis) + Abundance
+```python
+ontosunburst(interest_set=['A', 'B', 'C'], 
+             abundances=[8, 3, 1],
              reference_set=['A', 'B', 'C', 'D', 'E', 'F'], 
              ref_abundances=[8, 12, 3, 10, 1, 22])
 ```
 
-#### No reference
+### Without reference
+
+#### All information
 ```python
-ontosunburst(interest_set=['A', 'B', 'C'], abundances=[8, 3, 1],
+ontosunburst(interest_set=['A', 'B', 'C'], 
+             abundances=[8, 3, 1],
              scores={'A': 0.002, 'B': 0.5, 'C': 0.2, 'AB': 0.01, 'BC': 0.007, 'ABBC': 1.0})
 ```
 
-#### Etc...
+#### No abundances + Scores
+```python
+ontosunburst(interest_set=['A', 'B', 'C'], 
+             scores={'A': 0.002, 'B': 0.5, 'C': 0.2, 'AB': 0.01, 'BC': 0.007, 'ABBC': 1.0})
+```
+
+#### Abundances + No scores
+```python
+ontosunburst(interest_set=['A', 'B', 'C'], 
+             abundances=[8, 3, 1])
+```
+
+#### No abundances + No scores
+```python
+ontosunburst(interest_set=['A', 'B', 'C'])
+```
 
 # Command line inputs
 
