@@ -29,5 +29,5 @@ ontologies, and even allows you to use your own locally-defined ontology.
 * [Analysis](https://github.com/AuReMe/Ontosunburst/wiki/Analysis)
 * [Ontologies](https://github.com/AuReMe/Ontosunburst/wiki/Ontologies)
 * [Weighting](https://github.com/AuReMe/Ontosunburst/wiki/Weighting)
-* [Comparison]()
-* [Additional options]()
+* [Comparison](https://github.com/AuReMe/Ontosunburst/wiki/Comparison)
+* [Additional options](https://github.com/AuReMe/Ontosunburst/wiki/Additional_options)
