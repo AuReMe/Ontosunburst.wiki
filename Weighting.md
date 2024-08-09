@@ -46,7 +46,7 @@ uniques initially weighted children (calculated weight).
 
 ![image](./Figures/Sunburst_weights.png)
 
-## Sectors size
+# Sectors size
 
 The calculated weight is used to calculate the sectors size 
 (and the colorization for topology analysis).
@@ -60,45 +60,51 @@ equal to sector's proportion.
 
 ### Case 1 : strict inferiority
 
+-----
+
+**Input**
 - **A** has as parents **C** 
 - **A** has as proportion *0.3*
 - **B** has as parents **C**
 - **B** has as proportion *0.2*
 - **C** has as proportion *0.6*
 
-
-
+**Finality**
 - *0.2+0.3 < 0.6*
-- Then **C** has as proportion *0.6*
-- Then **A** has as proportion *0.3*
-- Then **B** has as proportion *0.2*
+- Then **C** has as size *0.6*
+- Then **A** has as size *0.3*
+- Then **B** has as size *0.2*
 
 ### Case 2 : Equality
 
+-----
+
+**Input**
 - **A** has as parents **C** 
 - **A** has as proportion *0.3*
 - **B** has as parents **C**
 - **B** has as proportion *0.2*
 - **C** has as proportion *0.5*
 
-
-
+**Finality**
 - *0.2+0.3 = 0.5*
-- Then **C** has as proportion *0.5*
-- Then **A** has as proportion *0.3*
-- Then **B** has as proportion *0.2*
+- Then **C** has as size *0.5*
+- Then **A** has as size *0.3*
+- Then **B** has as size *0.2*
 
 ### Case 3 : strict superiority
 
+-----
+
+**Input**
 - **A** has as parents **C** 
 - **A** has as proportion *0.75*
 - **B** has as parents **C**
 - **B** has as proportion *0.25*
 - **C** has as proportion *0.8*
 
-
-
+**Finality**
 - *0.5+0.5 > 0.8*
-- Then **C** has as proportion *0.8*
-- Then **A** has as proportion *0.6* : ${0.75 \over {0.75+0.25}} \times 0.8$
-- Then **B** has as proportion *0.2* : ${0.25 \over {0.75+0.25}} \times 0.8$
+- Then **C** has as size *0.8*
+- Then **A** has as size *0.6* : ${0.75 \over {0.75+0.25}} \times 0.8$
+- Then **B** has as size *0.2* : ${0.25 \over {0.75+0.25}} \times 0.8$
