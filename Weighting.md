@@ -11,27 +11,36 @@ uniques initially weighted children (calculated weight).
 
 ### Case 1 : Simple case
 
+---
+
+**Input**
 - **A** has as parents **C** 
 - **A** has as input weight *3*
 - **B** has as parents **C**
 - **B** has as input weight *2*
 
-
+**Finality**
 - Then **C** has as calculated weight *3+2=5*
 
 ### Case 2 : Multiple weights
 
+---
+
+**Input**
 - **A** has as parents **C** 
 - **A** has as input weight *3*
 - **B** has as parents **C**
 - **B** has as input weight *2*
 - **C** has as input weight *1*
 
-
+**Finality**
 - Then C has as calculated weight *3+2+1=6*
 
 ### Case 3 : Duplicated children
 
+---
+
+**Input**
 - **A** has as parents **C** 
 - **A** has as input weight *3*
 - **B** has as parents **C**
@@ -40,7 +49,7 @@ uniques initially weighted children (calculated weight).
 - **A-** has as parents **C**
 - **A-** has as input weight *1*
 
-
+**Finality**
 - Then **A** has as calculated weight *3+1=4*
 - Then **C** has as calculated weight *3+2+1=6* (**A-** counted only once)
 
