@@ -1,4 +1,4 @@
-# Installation
+# Package installation
 
 Python 3.10 recommended
 

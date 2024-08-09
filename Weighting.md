@@ -127,4 +127,4 @@ ratio at 33.3% (instead of 50%).
 
 In this case the colorization in topology analysis can help to compare sectors proportions.
 
-This situation happens in cases where the ontology has concepts with more than 1 parent. 
+This situation can happen in cases where the ontology has concepts with more than 1 parent. 
