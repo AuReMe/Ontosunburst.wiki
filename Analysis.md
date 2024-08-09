@@ -50,10 +50,10 @@ their ancestors of the interest set based on the given reference set.
 
 - An interest set :
   - Library : `interest_set` parameter (+ `abundances` if available)
-  - Command line : `--input`, `-i` argument (ID + abundances *(optional)*)
+  - Command line : `--input`, `-i` argument (**col1:** ID + **col2:** abundances *(optional)*)
 - A reference set :
   - Library : `reference_set` parameter (+ `ref_abundances` if available)
-  - Command line : `--ref`, `-ir` argument (ID + abundances *(optional)*)
+  - Command line : `--ref`, `-ir` argument (**col1 :** ID + **col2 :** abundances *(optional)*)
 - Enrichment analysis :
   - Library : `analysis='enrichment'`
   - Command line : `--analysis enrichment`, `-a enrichment`
@@ -79,11 +79,11 @@ to display the leaves interest concepts.
 
 - An interest set :
   - Library : `interest_set` parameter (+ `abundances` if available)
-  - Command line : `--input`, `-i` argument (ID + abundances + scores)
+  - Command line : `--input`, `-i` argument (**col1 :** ID + **col2 :** abundances + **col3 :** scores)
 - The p-values (score) of the interest set concept + ancestors :
   - Library : `scores` parameter (`dict(ID: score)`)
-  - Command line : score column (col 3) of `--input`, `-i` argument 
-(ID + abundances + **scores**). If no abundance set to 1 (col 2) for each input concept.
+  - Command line : score column (**col3**) of `--input`, `-i` argument 
+(col1 : ID + col2 : abundances + **col3 : scores**). If no abundance (**col2**), set to 1 for each input concept.
 - Enrichment analysis :
   - Library : `analysis='enrichment'`
   - Command line : `--analysis enrichment`, `-a enrichment`

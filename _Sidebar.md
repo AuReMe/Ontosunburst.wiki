@@ -5,12 +5,12 @@
 
 # Usage
 
-* [Library](https://github.com/AuReMe/Ontosunburst/wiki/00-Library)
-* [Command Line](https://github.com/AuReMe/Ontosunburst/wiki/01-CommandLine)
+* [Library](https://github.com/AuReMe/Ontosunburst/wiki/Library)
+* [Command Line](https://github.com/AuReMe/Ontosunburst/wiki/CommandLine)
 
 # Methods
 
-* [Analysis](https://github.com/AuReMe/Ontosunburst/wiki/10-Analysis)
+* [Analysis](https://github.com/AuReMe/Ontosunburst/wiki/Analysis)
 * [Ontologies]()
 * [Weighting]()
 * [Comparison]()
