@@ -4,7 +4,7 @@
 The tool allows you to use 2 Analysis methods :
 
 - `'topology'` (DEFAULT VALUE)  Used to represent the topology of the set of interest. 
-Will represent the set of antecedents of the concepts of interest. 
+Will represent the set of ancestors of the concepts of interest. 
 Colorize sectors to highlight dominant concepts.
   - Sector Size : cumulative weight of each concept
   - Sector Color : cumulative weight of each concept
@@ -33,6 +33,56 @@ ontosunburst -a ANALYSIS
 ```
 
 # Topology Analysis
+
+Topology analysis requires at least an interest set. A reference set can also be given to allow
+a comparison of the cumulative weights. 
+
+
+The weights are cumulative, each weight of a concept is equal to the sum of the weights of its 
+uniques initially weighted children.
+
+### Simple case :
+
+- **A** has as parents **C** 
+- **A** has as input weight *3*
+- **B** has as parents **C**
+- **B** has as input weight *2*
+- Then **C** has as calculated weight *3+2=5*
+
+### Case of multiple weights :
+
+- **A** has as parents **C** 
+- **A** has as input weight *3*
+- **B** has as parents **C**
+- **B** has as input weight *2*
+- **C** has as input weight *1*
+- Then C has as calculated weight *3+2+1=6*
+
+### Case of duplicated children :
+
+- **A** has as parents **C** 
+- **A** has as input weight *3*
+- **B** has as parents **C**
+- **B** has as input weight *2*
+- **A-** has as parents **A**
+- **A-** has as parents **C**
+- **A-** has as input weight *1*
+- Then **A** has as calculated weight *3+1=4*
+- Then **C** has as calculated weight *3+2+1=6* (**A-** counted only once)
+
+
+### Requirements
+
+- An interest set :
+  - Library : `interest_set` parameter (+ `abundances` if available)
+  - Command line : `--input`, `-i` argument (**col1:** ID + **col2:** abundances *(optional)*)
+
+### Optional
+
+- A reference set :
+  - Library : `reference_set` parameter (+ `ref_abundances` if available)
+  - Command line : `--ref`, `-ir` argument (**col1 :** ID + **col2 :** abundances *(optional)*)
+
 
 # Enrichment Analysis
 
