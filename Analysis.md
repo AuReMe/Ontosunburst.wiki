@@ -53,7 +53,7 @@ the `abundances` and `ref_abundances` parameters.
 
 - A reference set :
   - Library : `reference_set` parameter (+ `ref_abundances` if available)
-  - Command line : `--ref`, `-ir` argument (**col1 :** ID + **col2 :** abundances *(optional)*)
+  - Command line : `--ref`, `-r` argument (**col1 :** ID + **col2 :** abundances *(optional)*)
 
 
 # Enrichment Analysis
