@@ -28,7 +28,7 @@ pip install -e .
 
 ## Requirements
 
-Need *Apache Jena Fuseki* SPARQL server for ChEBI and GO requests and their OWL files.
+Need *Apache Jena Fuseki* SPARQL server and ChEBI and GO OWL files.
 
 - Download *Apache Jena Fuseki* : https://jena.apache.org/download/index.cgi 
 - Download ChEBI ontology : https://ftp.ebi.ac.uk/pub/databases/chebi/ontology/
