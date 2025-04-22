@@ -21,11 +21,10 @@ pip install ontosunburst
 Inside the cloned repository :
 
 ```commandline
-pip install -r requirements.txt
 pip install -e .
 ```
 
-# Set up Jena SPARQL server (optional : for ChEBI and GO)
+# Set up Jena SPARQL server (optional : for generating your own ChEBI and GO input files)
 
 ## Requirements
 
