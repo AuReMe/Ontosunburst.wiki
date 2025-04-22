@@ -183,7 +183,7 @@ The TSV interest set input file must have no header and 1 to 2 columns respectiv
 #### With reference
 
 ```commandline
-ontosunburst -i interest_set.tsv -ir reference_set.tsv
+ontosunburst -i interest_set.tsv -r reference_set.tsv
 ```
 #### Without reference
 
