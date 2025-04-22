@@ -75,7 +75,7 @@ their ancestors of the interest set based on the given reference set.
   - Command line : `--input`, `-i` argument (**col1:** ID + **col2:** abundances *(optional)*)
 - A reference set :
   - Library : `reference_set` parameter (+ `ref_abundances` if available)
-  - Command line : `--ref`, `-ir` argument (**col1 :** ID + **col2 :** abundances *(optional)*)
+  - Command line : `--ref`, `-r` argument (**col1 :** ID + **col2 :** abundances *(optional)*)
 - Enrichment analysis :
   - Library : `analysis='enrichment'`
   - Command line : `--analysis enrichment`, `-a enrichment`
@@ -115,4 +115,4 @@ set to 1 for each interest set input concept and to 0 for each ancestor.
 
 - A reference set :
   - Library : `reference_set` parameter (+ `ref_abundances` if available)
-  - Command line : `--ref`, `-ir` argument (ID + abundances *(optional)*)
+  - Command line : `--ref`, `-r` argument (ID + abundances *(optional)*)
