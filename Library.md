@@ -1,7 +1,7 @@
-## Main function : `ontosunburst.ontosunburst`
+## Main function : `ontosunburst`
 
 ```python
-from ontosunburst.ontosunburst import ontosunburst
+from ontosunburst import ontosunburst
 ```
 
 
@@ -14,7 +14,7 @@ Parameters
 | Parameter        | Type                         | Default      | Values                                                                            | Description                                                                                                                                                                                              |
 |------------------|------------------------------|--------------|-----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `interest_set`   | `List[str]`                  |              |                                                                                   | Interest set of concepts to classify. <br/> List of the ontology ID's.                                                                                                                                   |
-| `ontology`       | `str`                        | `None`       | `'metacyc'` <br/> `'ec'` <br/> `'chebi'` <br/> `'kegg'` <br/> `'go'` <br/> `None` | [Ontology](https://github.com/AuReMe/Ontosunburst/wiki/Ontologies) to use <br/> (or None if personal ontology)                                                                                           |
+| `ontology`       | `str`                        | `None`       | `'metacyc'` <br/> `'ec'` <br/> `'chebi'` <br/> `'chebi_r'` <br/> `'kegg'` <br/> `'go_cc'` <br/> `'go_bp'` <br/> `'go_mf'` <br/> `'go'` <br/> `None` | [Ontology](https://github.com/AuReMe/Ontosunburst/wiki/Ontologies) to use <br/> (or None if personal ontology)                                                                                           |
 | `root`           | `str`                        | `None`       |                                                                                   | Root item of the [ontology](https://github.com/AuReMe/Ontosunburst/wiki/Ontologies). <br/> (To precise only if personal ontology)                                                                        |
 | `abundances`     | `List[str]`                  | `None`       |                                                                                   | Abundance values associated to interest_set list parameter. <br/> (List of abundances : indexes matching corresponding interest_set ID's)                                                                |
 | `scores`         | `Dict[str, float]`           | `None`       |                                                                                   | Dictionary associating for each ontology ID, its enrichment score. <br/> If None enrichment will be calculated.                                                                                          |
