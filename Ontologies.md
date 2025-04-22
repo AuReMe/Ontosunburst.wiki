@@ -14,35 +14,46 @@ ontosunburst(ontology='ec')
 ```
 
 The different ontologies are :
-- Metacyc classes : `metacyc`
-- Enzyme commission numbers : `ec`
-- Kegg classes : `kegg`
-- Gene Ontology classes : `go`
-- ChEBI roles : `chebi`
+- Metacyc classes (v26.0) : `metacyc`
+- Enzyme commission numbers (v05 feb 2025): `ec`
+- Kegg classes (v113.0) : `kegg`
+- Gene Ontology Cellular Components classes (v06 feb 2025) : `go_cc`
+- Gene Ontology Molecular Functions classes (v06 feb 2025) : `go_mf`
+- Gene Ontology Biological Process classes (v06 feb 2025) : `go_bp`
+- Gene Ontology classes (Fusion of 3) (v06 feb 2025) : `go`
+- ChEBI classes (v239): `chebi`
+- ChEBI roles: (v239) `chebi_r`
 
-Ontologies can be used through integrated local files or through SPARQL requests.
+Ontologies can be used through integrated local files with versions listed above.
 
 ### Integrated local files
 
 If you don't precise a path to your own ontology file, default integrated files will be used :
 
-- `metacyc` : `ontosunburst/Inputs/MetaCyc26_0_classes.json`
-- `ec` : `ontosunburst/Inputs/enzymes_ontology.json`
-- `kegg` : `ontosunburst/Inputs/kegg_onto.json`
+- `metacyc` : `ontosunburst/Inputs/metacyc__26-0__classes.json`
+- `ec` : `ontosunburst/Inputs/ec__05feb25__classes.json`
+- `kegg` : `ontosunburst/Inputs/kegg__113-0__classes.json`
+- `go_cc` :  `ontosunburst/Inputs/go_cc__06feb25__classes.json`
+- `go_mf` :  `ontosunburst/Inputs/go_mf__06feb25__classes.json`
+- `go_bp` :  `ontosunburst/Inputs/go_cc__06feb25__classes.json`
+- `chebi` :  `ontosunburst/Inputs/chebi__239__classes.json`
+- `chebi_r` :  `ontosunburst/Inputs/chebi_r__239__classes.json`
+
+For `go`, the fusion of the three files (cc, mf, bp) is done computationally.
 
 ### Personal file
 
-If you don't want to use the default integrated files for the 3 previous ontologies you can
-give yours as input with the `class_ontology` parameter 
-or `--class_ontology` and `-cl` arguments.
+If you don't want to use the default integrated files you can
+give yours as input with the `ontology_dag` parameter 
+or `--ontology_dag` and `-od` command line arguments.
 
 Ex :
 
 ```commandline
-ontosunburst --onto ec -cl path/to/my/ec/ontology/file
+ontosunburst --onto ec -od path/to/my/ec/ontology/file
 ```
 ```python
-ontosunburst(ontology='ec', class_ontology='path/to/my/ec/ontology/file')
+ontosunburst(ontology='ec', ontology_dag='path/to/my/ec/ontology/file')
 ```
 
 ### SPARQL requests (owl files)
