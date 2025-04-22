@@ -63,7 +63,7 @@ Returns
 # Examples
 
 ```python
-from ontosunburst.ontosunburst import ontosunburst
+from ontosunburst import ontosunburst
 
 INT_LST = ['CPD-24674', 'CPD-24687', 'CPD-24688']
 REF_LST = ['CPD-24674', 'CPD-24687', 'CPD-24688',
@@ -73,11 +73,11 @@ REF_LST = ['CPD-24674', 'CPD-24687', 'CPD-24688',
            'CPD-12806', 'CPD-12812', 'CPD-12816',
            'CPD-1282', 'CPD-12824', 'CPD-1283']
 
-fig = ontosunburst(interest_set=INT_LST, ontology='metacyc', scores=None,
-                   abundances=None, reference_set=REF_LST, ref_abundances=None,
-                   analysis='topology', output='mc7', write_output=False,
-                   class_ontology=None, labels='default', endpoint_url=None,
-                   test='binomial', root_cut='cut', path_cut='uncut',
+fig = ontosunburst(interest_set=INT_LST, ontology='metacyc', abundances=None, 
+                   reference_set=REF_LST, ref_abundances=None, analysis='topology', 
+                   output='mc7', scores=None, write_output=False,
+                   ontology_dag_input=None, input_root=None, id_to_label_input=True, 
+                   labels=True, test='binomial', root_cut='cut', path_cut='uncut',
                    ref_base=True, show_leaves=True)
 
 # EQUIVALENT TO :
